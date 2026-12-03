@@ -1,15 +1,15 @@
-# Installation / Updating / Removal leads the category sample, involved entities include Python 3.11, Openshot, Kwin etc - while Loading / Startup leads the entity sample (AppImage), involved entities include Terminal, PCSX2, OpenShot 3.0, etc
+# Installation / Updating / Removal leads the category sample, with issues involving Python 3.11, OpenShot, KWin, DaVinci Resolve, Manjaro Linux, Windows 10, and dd — while Loading / Startup leads the AppImage sample, with issues involving AppImage, PCSX2, OpenShot 3.0, VSCodium, libwebkit2gtk-4.0.so.37, terminal, and libgio
 
 
-The category sample takes ten topics from the Manjaro Linux third-party forum and the entity sample (AppImage) takes ten topics from the same forum, but using a specific entity search filter. So, which problem states are the most frequent and which entities are associated with them? The installation / updating / removal problem state is the most frequent regarding the category sample, and it includes the following entities: python 3.11, Openshot, Kwin, Davinci Resolve, Manjaro Linux, Windows 10, and dd. The loading / startup problem state is the most frequent within the entity sample (AppImage). It includes the entities PCSX2, Openshot 3.0, VSCodium, libwebkit2gtk-4.0.so.37, terminal, and libgio.
+The category sample takes ten topics from the Manjaro Linux third-party forum and the entity sample (AppImage) takes ten topics from the same forum, but using a specific entity search filter. So, which problem states are the most frequent and which entities are associated with them? The installation / updating / removal problem state is the most frequent regarding the category sample, and it involves: python 3.11, Openshot, Kwin, Davinci Resolve, Manjaro Linux, Windows 10, and dd. The loading / startup problem state is the most frequent within the entity sample (AppImage). It involves AppImage, PCSX2, Openshot 3.0, VSCodium, libwebkit2gtk-4.0.so.37, terminal, and libgio.
 
 > *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
 ---
 
-## Installation / Updating / Removal is the most frequent problem state in the category sample, with issues involving Appimage, Python 3.11, firefox, etc
+## Installation / Updating / Removal is the most frequent problem state in the category sample, with issues involving Python 3.11, OpenShot, KWin, DaVinci Resolve, Manjaro Linux, Windows 10, and dd
 
-The category sample from the Manjaro Linux forum contains ten entries organized from the most to the least number of replies. Which problem state is most frequently represented, and how many topics does it cover? The installation / updating / removal problem state is the most frequent, accounting for five topics in TAB1. DIA1 further supports this finding by grouping seven named entities under the same problem state.
+The category sample from the Manjaro Linux forum contains ten entries organized from the most to the least number of replies. Which problem state is most frequently represented, and how many topics does it cover? The installation / updating / removal problem state is the most frequent, accounting for five topics in TAB1. DIA1 further supports this finding by grouping python 3.11, openshot, kwin, DaVinci resolve, manjaro linux, windows 10, and dd under the same problem state.
 
 | sample\_number | topic | replies | views | tags | Named Entity 1 | Named Entity 2 | Problem |
 | ----: | ----: | ----: | ----: | ----: | ----: | ----: | ----: |
@@ -55,9 +55,9 @@ The category sample from the Manjaro Linux forum contains ten entries organized 
 
 ---
 
-## Loading / Startup is the most frequent problem state in the Entity (appimage) Sample in respect to libwebkit2gtk-4.0.so.37, terminal, libreoffice, etc
+## Loading / Startup is the most frequent problem state in the AppImage sample, with issues involving AppImage, PCSX2, OpenShot 3.0, VSCodium, libwebkit2gtk-4.0.so.37, terminal, and libgio
 
-The table uses AppImage, an entity identified in TAB1, to conduct a separate search that produces a new set of forum topics. However, does a single entity table tell us what is the most frequently represented problem state?. The loading / startup problem is the most frequently encountered problem state accounting for six out of ten forum topics shown in TAB2.
+A separate search uses AppImage, identified in TAB1, to produces a new set of forum topics. Which problem state accounts for the greatest number of topics in the AppImage sample? The loading / startup problem is the most frequently encountered problem state, accounting for six out of ten forum topics shown in TAB2.
 
 | sample\_number | topic | replies | views | activity | tags | Named Entity 1 | Named Entity 2 | Named Entity 3 | Problem |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | ----- | :---: | :---: |
@@ -76,9 +76,9 @@ The table uses AppImage, an entity identified in TAB1, to conduct a separate sea
 
 ---
 
-## Loading / Startup contains the most named entities in the AppImage Sample such as PCSX2, Openshot 3.0, VSCodium, etc
+## Loading / Startup involves the most software components in the AppImage sample, including AppImage, PCSX2, OpenShot 3.0, VSCodium, libwebkit2gtk-4.0.so.37, terminal, and libgio
 
-DIA2 takes findings from TAB2 and sorts each entity into problem state categories. However, does TAB2’s large amount of data tell us which problem state contains the most amount of entities? The Loading / startup problem state contains the most amount of entities with seven across six topic forums.
+DIA2 takes findings from TAB2 and sorts each entity into problem state categories. Which problem state in the AppImage sample involves the greatest number of distinct software components? The Loading / startup problem state contains the greatest amount of software components with seven across six topic forums.
 
 ```
 .  
